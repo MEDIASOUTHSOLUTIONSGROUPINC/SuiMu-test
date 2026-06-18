@@ -1,0 +1,5 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0/20",
+  "features": {},
+  "postAttachCommand": "npm install && npm run dev"
+}
